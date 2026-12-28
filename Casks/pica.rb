@@ -1,6 +1,6 @@
 cask "pica" do
-  version "1.3.1"
-  sha256 "fd253bcf6b5651661dcb55e5b24a1caa2d1d7fb8fe03cb3041044c6ac92ce7a3"
+  version "1.4.0"
+  sha256 "1b2e1adae69921ef3a6c4806368b466d861cd1e6474470b6b40d1a6b18b39ff9"
 
   url "https://github.com/isitlive/pica/releases/download/v#{version}/Pica-#{version}-arm64.dmg"
   name "Pica"
