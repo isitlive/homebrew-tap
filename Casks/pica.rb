@@ -1,11 +1,8 @@
 cask "pica" do
-  arch arm: "arm64", intel: "x86_64"
+  version "1.3.1"
+  sha256 "fd253bcf6b5651661dcb55e5b24a1caa2d1d7fb8fe03cb3041044c6ac92ce7a3"
 
-  version "1.3.0"
-  sha256 arm:   "411bc8e0ef1d8859baef3d6b4cd9d282207a792d4149944878fa1ffd95857f87",
-         intel: "5139fb636fe6ad1520fa78766c07b6a37c30892c56cd3b7ef72af48b03ca7851"
-
-  url "https://github.com/isitlive/pica/releases/download/v#{version}/Pica-#{version}-#{arch}.dmg"
+  url "https://github.com/isitlive/pica/releases/download/v#{version}/Pica-#{version}-arm64.dmg"
   name "Pica"
   desc "Local-first native GPU Markdown knowledge workbench & AI Agent CLI control plane"
   homepage "https://isitlive.github.io/pica/"
@@ -15,6 +12,7 @@ cask "pica" do
     strategy :github_latest
   end
 
+  depends_on arch: :arm64
   depends_on macos: :monterey
 
   app "Pica.app"
