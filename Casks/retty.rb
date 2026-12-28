@@ -1,9 +1,9 @@
 cask "retty" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "2.0.0"
-  sha256 arm:   "29bdf6e3d4c2c8ea279e77665ce536ec2e806f00c8126badc1aa5983106026a6",
-         intel: "30f2b8974af0bf55e00f36938242b1ebe2028ad3785a76908bd9a57929102ba2"
+  version "2.1.0"
+  sha256 arm:   "80bddf9334fd27a7fd0403587c93cc771a6edbd10b447781a2c1f62cff36e20b",
+         intel: "96965c9f70134433630e4d6deb057b174d80faf96e9d89f545ae37ad5bffd3b7"
 
   url "https://github.com/isitlive/retty/releases/download/v#{version}/Retty-#{version}-#{arch}.dmg"
   name "Retty"
